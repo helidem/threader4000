@@ -5,20 +5,8 @@ Threader4000 is a script written in Python3 that allows multi-threaded port scan
 
 ## Requirements
 Python3 must be installed on your system in order to function
-Pip3 for installation via PyPi repository
 
 ## Installation
-**Installation via Pip**
-
-```bash 
-pip3 install threader4000
-```
-
-Run by typing:
-```bash
-threader4000
-```
-
 **Install via Git**
 
 ```bash

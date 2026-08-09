@@ -6,6 +6,20 @@ Threader4000 is a script written in Python3 that allows multi-threaded port scan
 ## Requirements
 Python3 must be installed on your system in order to function
 
+## Usage
+
+Run Threader4000 interactively:
+
+```bash
+python3 threader4000.py
+```
+
+Pass `-F` or `--fast` to scan Nmap's default top 1000 TCP ports instead of the full 1-65535 range:
+
+```bash
+python3 threader4000.py -F example.com
+```
+
 ## Installation
 **Install via Git**
 
